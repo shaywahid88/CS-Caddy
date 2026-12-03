@@ -1,1 +1,1 @@
-# CS-Caddy
+CS Caddy v0.3. Deploy to Cloudflare Pages with no framework, blank build command, output directory . . Open deployed URL in Safari. Practice use only; heuristic recommendations.
